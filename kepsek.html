@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Dashboard Kepala Sekolah</title>
+    <link rel="stylesheet" href="css/main.css">
+    <script>
+        const user = JSON.parse(localStorage.getItem("guru"));
+        if (!user || user.role !== "kepsek") {
+            alert("AKSES DITOLAK! Halaman khusus Kepala Sekolah.");
+            // Arahkan kembali ke index.html (Login) jika ditolak
+            window.location.href = "index.html";
+        }
+    </script>
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <h1>Dashboard Kepala Sekolah</h1>
+            <p class="subtitle">Monitoring Aktivitas Guru</p>
+            <button onclick="logout()" class="btn-danger" style="width: auto;">Keluar</button>
+        </header>
+
+        <main>
+            <section class="card">
+                <h2>📊 Rekap Modul Ajar</h2>
+                <ul id="rekapSemuaModul"></ul>
+            </section>
+
+            <section class="card">
+                <h2>📝 Rekap Bank Soal</h2>
+                <ul id="rekapSemuaSoal"></ul>
+            </section>
+        </main>
+    </div>
+
+    <script src="js/auth.js"></script>
+    <script src="js/kepsek.js"></script>
+</body>
+</html>

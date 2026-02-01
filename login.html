@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - Asisten Guru AI</title>
+    <link rel="stylesheet" href="CSS/main.css">
+    <style>
+        /* Gaya Khusus Halaman Login */
+        body {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 20px;
+        }
+        .login-container {
+            width: 100%;
+            max-width: 400px;
+        }
+        
+        .logo-display {
+            width: 90px;
+            height: 90px; 
+            margin: 30px auto 15px;
+        }
+        
+        h1 {
+            text-align: center; 
+            color: #333; 
+            margin-bottom: 20px;
+        }
+        
+    </style>
+</head>
+<body>
+    <div class="login-container">
+        
+        <div class="logo-display"></div> 
+        
+        <h1 style="font-size: 1.8em; color: #007bff; margin-bottom: 5px;">ASISTEN GURU AI</h1>
+        <p style="text-align: center; color: #666; margin-bottom: 20px;">Silakan Masuk untuk Menggunakan Layanan</p>
+
+
+        <div class="card" style="padding: 30px;">
+            
+            <form id="loginForm">
+                
+                <label>Nama Lengkap & Gelar:</label>
+                <input type="text" id="nama" placeholder="Cth: Rendi Rahadian, S.Pd" required>
+
+                <label>Asal Sekolah:</label>
+                <input type="text" id="sekolah" value="UPTD SDN Rawabuntu 03" required>
+
+                <label>Masuk Sebagai:</label>
+                <select id="role">
+                    <option value="guru">Guru Mata Pelajaran</option>
+                    <option value="kepsek">Kepala Sekolah</option>
+                </select>
+
+                <button type="submit">MASUK SEKARANG</button>
+            </form>
+        </div>
+        
+        <p style="text-align: center; margin-top: 20px; font-size: 12px; color: #888;">
+            Asisten Guru AI &copy; 2025 | Dibuat oleh Rendi Rahadian, S.Pd
+        </p>
+    </div>
+
+    <script src="Js/auth.js"></script>
+
+</body>
+</html>

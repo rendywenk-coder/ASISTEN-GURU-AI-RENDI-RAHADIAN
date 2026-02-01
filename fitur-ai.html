@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Asisten Guru AI - Chat</title>
+    <link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <h1>Asisten Guru AI</h1>
+            <p class="subtitle">Mode Chat Bebas</p>
+            <a href="dashboard.html" style="text-decoration: none;">
+                <button style="background: #6c757d; width: auto; margin-top:10px;">⬅️ Kembali ke Dashboard</button>
+            </a>
+        </header>
+
+        <main>
+            <div class="card">
+                <label for="promptInput"><b>Perintah AI:</b></label>
+                <textarea id="promptInput" placeholder="Contoh: Buatkan RPP untuk kelas 2 tema hidup bersih..."></textarea>
+                
+                <button id="btnAI" onclick="prosesAI()">Proses AI</button>
+            </div>
+
+            <div class="card result-card">
+                <h3>Output:</h3>
+                <div id="loading" style="display: none;">Sedang berpikir...</div>
+                <pre id="output">Hasil akan muncul di sini...</pre>
+            </div>
+        </main>
+    </div>
+
+    <script src="js/auth.js"></script> 
+    <script src="js/ai.js"></script>
+</body>
+</html>
